@@ -1,19 +1,12 @@
-# Here select query will not work
-
-WITH cte AS (
-    SELECT
-        id,
-        email,
-        ROW_NUMBER() OVER (
-            PARTITION BY email
-            ORDER BY id
-        ) AS rn
-    FROM Person
+WITH CTE AS (
+Select id, email,
+ROW_NUMBER() OVER(
+    PARTITION BY email
+    ORDER BY id
+) as rn
+from Person 
 )
-DELETE FROM Person
-WHERE id IN (
-    SELECT id
-    FROM cte
-    WHERE rn > 1
-);
 
+DELETE 
+FROM Person
+where id IN (SELECT id from CTE where rn>1)
