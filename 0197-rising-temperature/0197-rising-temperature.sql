@@ -10,4 +10,4 @@ from Weather)
 
 Select id
 from CTE 
-where (temperature > previous_temperature) and (DATEDIFF(recordDate,previous_record_date))=1
+where (temperature > previous_temperature) and (DATEDIFF(recordDate, previous_record_date))=1
