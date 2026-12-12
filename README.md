@@ -13,4 +13,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0607-sales-person](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/0607-sales-person) |
 | [1068-product-sales-analysis-i](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1068-product-sales-analysis-i) |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 <!---LeetCode Topics End-->
