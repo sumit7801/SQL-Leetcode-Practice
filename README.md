@@ -18,5 +18,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1587-bank-account-summary-ii](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1587-bank-account-summary-ii) |
 | [1693-daily-leads-and-partners](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1693-daily-leads-and-partners) |
+| [1890-the-latest-login-in-2020](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1890-the-latest-login-in-2020) |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 <!---LeetCode Topics End-->
