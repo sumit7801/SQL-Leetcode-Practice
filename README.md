@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0550-game-play-analysis-iv](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/0550-game-play-analysis-iv) |
 | [0596-classes-with-at-least-5-students](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/0596-classes-with-at-least-5-students) |
 | [0607-sales-person](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/0607-sales-person) |
+| [0626-exchange-seats](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/0626-exchange-seats) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1068-product-sales-analysis-i](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1068-product-sales-analysis-i) |
 | [1211-queries-quality-and-percentage](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1211-queries-quality-and-percentage) |
