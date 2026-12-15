@@ -6,13 +6,6 @@ group by user_id
 
 ),
 
-movieWithAvgRating  as (
- Select movie_id, AVG(rating) as avg_rating
- from MovieRating
-  where created_at >= '2020-02-01' and created_at <= '2020-02-29'
- group by movie_id
-),
-
 result1 as (Select /*useridWithMovieCount.user_id, movieCount,*/ u.name as results
 from useridWithMovieCount
 left join Users as u
@@ -21,6 +14,12 @@ where movieCount = (Select max(movieCount) from useridWithMovieCount)
 order by name
 limit 1 ) ,
 
+movieWithAvgRating  as (
+ Select movie_id, AVG(rating) as avg_rating
+ from MovieRating
+  where created_at >= '2020-02-01' and created_at <= '2020-02-29'
+ group by movie_id
+),
 
 
 result2 as (Select m.title as results
