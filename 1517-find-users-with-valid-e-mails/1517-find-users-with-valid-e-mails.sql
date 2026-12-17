@@ -1,0 +1,4 @@
+
+Select user_id, name, mail
+from Users
+where regexp_like(mail, '^[a-zA-Z][A-Za-z0-9_\\.-]*@leetcode\\.com$' , 'c')
