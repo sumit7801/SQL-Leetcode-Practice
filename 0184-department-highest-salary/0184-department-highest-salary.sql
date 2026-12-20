@@ -5,5 +5,5 @@ from
 from Employee e
 left join Department d
 on e.departmentId = d.id) sub_query
-where salaries_rank <=1
+where salaries_rank =1
 
