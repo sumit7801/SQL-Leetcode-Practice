@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1667-fix-names-in-a-table](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1667-fix-names-in-a-table) |
 | [1683-invalid-tweets](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1683-invalid-tweets) |
 | [1693-daily-leads-and-partners](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1693-daily-leads-and-partners) |
+| [1729-find-followers-count](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1729-find-followers-count) |
 | [1741-find-total-time-spent-by-each-employee](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1741-find-total-time-spent-by-each-employee) |
 | [1873-calculate-special-bonus](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1873-calculate-special-bonus) |
 | [1890-the-latest-login-in-2020](https://github.com/sumit7801/SQL-Leetcode-Practice/tree/master/1890-the-latest-login-in-2020) |
