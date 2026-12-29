@@ -1,11 +1,8 @@
 
-Select 
-ROUND((AVG(case when order_date = customer_pref_delivery_date then 1
+Select ROUND((AVG(case when order_date = customer_pref_delivery_date then 1
 else 0 
 end))*100.0,2) as immediate_percentage 
-
-from
-Delivery
+from Delivery
 where (customer_id, order_date) in (Select customer_id, min(order_date) as first_order_date
 from Delivery
 group by customer_id)
